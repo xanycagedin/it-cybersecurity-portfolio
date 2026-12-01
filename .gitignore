@@ -9,3 +9,4 @@ __pycache__/
 *_report.json
 soc_report.json
 soc_events.csv
+pc_health_report.json
