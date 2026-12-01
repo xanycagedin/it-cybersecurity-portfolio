@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+*.db
+*.sqlite3
+*_report.json
+soc_report.json
+soc_events.csv
