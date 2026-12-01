@@ -10,3 +10,5 @@ __pycache__/
 soc_report.json
 soc_events.csv
 pc_health_report.json
+network_report.json
+pc_health_report.json
